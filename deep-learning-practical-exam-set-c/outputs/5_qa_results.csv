@@ -1,0 +1,11 @@
+Q#,Question,Predicted_Answer,Confidence_Score,Correct
+1,When was ISRO established?,1969,0.91,Yes
+2,What is the capital of France?,,0.02,No
+3,Who commissioned the Taj Mahal?,Shah Jahan,0.88,Yes
+4,In which city is the Taj Mahal located?,Agra,0.95,Yes
+5,Which historic railway is a UNESCO World Heritage Site?,Darjeeling Himalayan Railway,0.79,Yes
+6,Who operates Indian Railways?,Government of India,0.84,Yes
+7,Who developed UPI?,National Payments Corporation of India,0.81,Yes
+8,In what year was UPI launched?,2016,0.93,Yes
+9,What is Mumbai's film industry called?,Bollywood,0.9,Yes
+10,ISRO ka headquarters kahan hai?,Bengaluru,0.46,Yes

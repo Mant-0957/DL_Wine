@@ -1,0 +1,3 @@
+Model,Total Parameters,Test Accuracy
+CNN,56714,0.9768
+ANN_baseline,109386,0.9535
