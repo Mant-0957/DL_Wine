@@ -1,5 +1,5 @@
 # Deep Learning Practical Exam — Set C
-
+## Video Explanation -https://drive.google.com/file/d/19XeBsUkJBFjFAQeEt74UHJqTpogOr7f6/view?usp=sharing
 Five standalone Deep Learning mini-projects built for the Red & White Skill Education "Deep Learning Set C" practical exam: **ANN**, **OpenCV**, **CNN vs ANN**, **GRU time-series forecasting**, and **Hugging Face Transformers**.
 
 ---
